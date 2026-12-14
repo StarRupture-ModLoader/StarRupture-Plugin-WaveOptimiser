@@ -2,3 +2,4 @@
 - Fixes: turning it off while wave work is waiting finishes that work at once. The debug panel greys out a feature that's off instead of hiding it.
 - Fixes: no longer reads a building or object that the game is in the middle of removing.
 - Needs Mod Loader v1.23.0 or newer
+- Fixes: ModLoader.log now lists the heat-excluded classes that have not loaded yet, instead of wrongly reporting that all of them resolved. Missing-struct retry lines show up too. Logging only, no change to how heat waves play.
